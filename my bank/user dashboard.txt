@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="top-bar">
+        <h2>Welcome, {{ user }}</h2>
+        <a href="/logout" class="logout-btn">Logout</a>
+    </div>
+
+    <div class="balance-card">
+        <h3>Current Balance</h3>
+        <h1>$ {{ balance }}</h1>
+    </div>
+
+    <div class="actions">
+
+        <div class="action-card">
+            <h3>Deposit</h3>
+            <form action="/deposit" method="POST">
+                <input type="number" name="amount" placeholder="Amount" required>
+                <button type="submit">Deposit</button>
+            </form>
+        </div>
+
+        <div class="action-card">
+            <h3>Withdraw</h3>
+            <form action="/withdraw" method="POST">
+                <input type="number" name="amount" placeholder="Amount" required>
+                <button type="submit">Withdraw</button>
+            </form>
+        </div>
+
+        <div class="action-card">
+            <h3>Transfer</h3>
+            <form action="/transfer" method="POST">
+                <input type="text" name="receiver" placeholder="Receiver Username" required>
+                <input type="number" name="amount" placeholder="Amount" required>
+                <button type="submit">Transfer</button>
+            </form>
+        </div>
+
+    </div>
+
+    <div class="transaction-section">
+        <h3>Transaction History</h3>
+
+        <table>
+            <tr>
+                <th>Sender</th>
+                <th>Receiver</th>
+                <th>Amount</th>
+                <th>Type</th>
+                <th>Date</th>
+            </tr>
+
+            {% for t in transactions %}
+            <tr>
+                <td>{{ t[1] }}</td>
+                <td>{{ t[2] }}</td>
+                <td>${{ t[3] }}</td>
+                <td>{{ t[4] }}</td>
+                <td>{{ t[5] }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

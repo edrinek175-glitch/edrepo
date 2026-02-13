@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>Welcome, {{ user }}</h1>
+    <h2>Balance: ${{ balance }}</h2>
+
+    <form action="/deposit" method="POST">
+        <input type="number" name="amount" placeholder="Deposit amount" required>
+        <button type="submit">Deposit</button>
+    </form>
+
+    <br>
+    <a href="/logout">Logout</a>
+</div>
+
+</body>
+</html>

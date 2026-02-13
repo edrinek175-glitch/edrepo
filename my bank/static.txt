@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+}
+
+/* Center login */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card style */
+.card {
+    background: rgba(0,0,0,0.7);
+    padding: 40px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+}
+
+/* Dashboard layout */
+.dashboard {
+    padding: 40px;
+}
+
+/* Top bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logout button */
+.logout-btn {
+    background: crimson;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Balance card */
+.balance-card {
+    background: #00c6ff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    color: black;
+}
+
+/* Action cards */
+.actions {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.action-card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+/* Forms */
+input {
+    display: block;
+    width: 90%;
+    padding: 8px;
+    margin: 10px auto;
+}
+
+button {
+    padding: 8px 15px;
+    background: #00c6ff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
